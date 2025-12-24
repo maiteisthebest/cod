@@ -1,0 +1,107 @@
+import datetime
+print(datetime.datetime.now())
+user_sign = input("what is your zodiac sign?").capitalize()
+def personal_zodiac():
+    if user_sign == "Aquarius":
+        Aquarius.read_zodiac()
+    elif user_sign == "Aries":
+        Aries.read_zodiac()
+    elif user_sign == "Cancer":
+        Cancer.read_zodiac()
+    elif user_sign == "Capricorn":
+        Capricorn.read_zodiac()
+    elif user_sign == "Gemini":
+        Gemini.read_zodiac()
+    elif user_sign == "Leo":
+        Leo.read_zodiac()
+    elif user_sign == "Libra":
+        Libra.read_zodiac()
+    elif user_sign == "Pisces":
+        Pisces.read_zodiac()
+    elif user_sign == "Sagittarius":
+        Sagittarius.read_zodiac()
+    elif user_sign == "Scorpio":
+        Scorpio.read_zodiac()
+    elif user_sign == "Taurus":
+        Taurus.read_zodiac()
+    elif user_sign == "Virgo":
+        Virgo.read_zodiac()
+    else:
+        print("please enter a valid zodiac sign")
+class Astrology:
+    def __init__(self, zodiac, category, love, work, future):
+        self.zodiac = zodiac
+        self.category = category
+        self.love = love
+        self.work = work
+        self.future = future
+    def read_zodiac(self):
+        print ("your zodiac sign is: " + self.zodiac)
+        print ("your zodiac type is: " + self.category)
+        print ("your love fortune is: " + self.love)
+        print ("your work fortune is: " + self.work)
+        print ("your future fortune is: " + self.future)
+
+
+Aquarius= Astrology ("Aquarius",
+                     "Air sign",
+                     " you are experiencing a void in the romance department. ",
+                     "You can make terrific progress in your work today by cashing in on one of your many ideas.",
+                     "The outlook for today is excellent. ")
+Aries = Astrology ("Aries",
+                  "Fire sign",
+                  "don't be surprised if you come away with more than happy memories. ",
+                  " Frustration with your work is going to run rampant for you today.",
+                  "Here's a day when some long-awaited attention or recognition comes your way.")
+Cancer = Astrology ("Cancer",
+                    "Water sign",
+                    "Love is on the surreal and unearthly side right now.",
+                    "This is a terrific day for you to ask for a promotion from someone you work with.",
+                    "You may have recently modified the material aspects of your life. Was it sufficient to stop there? ")
+Capricorn = Astrology ("Capricorn",
+                       "Earth sign",
+                       "The day's astral energy brings out some of the better qualities in your relationship.",
+                       "You are in a volatile position today. There is a great deal of pent up energy within you. ",
+                       " you're entering a more peaceful phase. ")
+Gemini = Astrology ("Gemini",
+                    "Air sign",
+                    "The celestial influence may make you feel inclined to fantasize more than usual.",
+                    "Make sure to double-check your work today. ",
+                    "This would be an ideal day to take extra care of your body.")
+Leo = Astrology ("Leo",
+                 "Fire sign",
+                 "Today's celestial influence does wonders for your love life. ",
+                 " Focus your ideas, organize your mind and concentrate.",
+                 "This will be a great day to meditate. ")
+Libra = Astrology ("Libra",
+                   "Air sign",
+                   "The celestial influence may strengthen and deepen the bond between you and your love interest.",
+                   " Don't try to prod someone else into something that he or she is not willing to do.",
+                   "Your efforts pay off as people listen to your advice and try to please you")
+Pisces = Astrology ("Pisces",
+                    "Water sign",
+                    "Today's astral energy creates a very sociable atmosphere. ",
+                    "You will take a giant step up today. Don't be afraid to do so.",
+                    " This will be a day rich in reflection. ")
+Sagittarius = Astrology ("Sagittarius",
+                         "Fire sign",
+                         "There is something genuinely good-natured and warmhearted about your relationships.",
+                         "Take care of the basics today.",
+                         "Sometimes friends become your real family.")
+Scorpio = Astrology ("Scorpio",
+                      "Water sign",
+                      "this might not be the best time to take either yourself or them too seriously. ",
+                      "The facts you collect today will be very important to you later on. ",
+                      "Today don't ignore any urge you feel for solitude. ")
+Taurus = Astrology ("Taurus",
+                    "Earth sign",
+                    "Love is just perfect today. ",
+                    "You can be more productive today than normal",
+                    "This will be a day of reflection. ")
+Virgo = Astrology ("Virgo",
+                   "Earth sign",
+                   "Today's celestial influence makes love like a magical fairytale.",
+                   "This is a good day for you to prepare for future career moves.",
+                   "Today promises to be excellent, but don't go overboard. ")
+
+personal_zodiac()
